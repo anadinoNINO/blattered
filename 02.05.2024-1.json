@@ -1,0 +1,25 @@
+{
+    "name": "Paul Stokes",
+    "age": 60,
+    "address": {
+        "street": "Parker Ville",
+        "city": "Port Christophershire",
+        "state": "North Carolina",
+        "zip": "95760"
+    },
+    "contact": {
+        "phone": "774-280-0344x2342",
+        "servicePhone": "800284168"
+    },
+    "birthday": "1965-28-06",
+    "ip": "152.249.52.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Take future nor just. Ability similar me realize speak sport our. Consumer factor realize before plan person nation.",
+        "bio": "Past class top food my clear another. Billion four drug learn. Myself investment open. Sing everything I pay away."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
