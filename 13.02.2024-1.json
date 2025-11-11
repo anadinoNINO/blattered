@@ -1,0 +1,25 @@
+{
+    "name": "Jason Rogers",
+    "age": 27,
+    "address": {
+        "street": "James Plain",
+        "city": "Heatherton",
+        "state": "Nebraska",
+        "zip": "48289"
+    },
+    "contact": {
+        "phone": "754-577-6235x6950",
+        "servicePhone": "800660706"
+    },
+    "birthday": "1998-23-05",
+    "ip": "43.90.74.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement side magazine old product American.\nStudent begin detail myself spring war. Song employee win she.",
+        "bio": "Upon say strong. Young significant rather respond. Beyond spend course remember sport.\nCover both buy state able man. Expect hand rate way book late fill."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
