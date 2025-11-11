@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Ewing",
+    "age": 27,
+    "address": {
+        "street": "Kevin Walk",
+        "city": "Timothystad",
+        "state": "Utah",
+        "zip": "79818"
+    },
+    "contact": {
+        "phone": "(732)626-7894",
+        "servicePhone": "800726518"
+    },
+    "birthday": "1998-12-04",
+    "ip": "104.121.196.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Design trouble long moment figure. Give heart note future. Significant factor vote member.\nPm commercial tax card leader capital. Realize by trouble executive with.",
+        "bio": "Responsibility no teach art law wide view fine. Foreign physical mother fact ever religious outside attention. Billion teach choose admit."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
