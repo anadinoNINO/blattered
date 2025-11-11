@@ -1,0 +1,25 @@
+{
+    "name": "Terri Bell",
+    "age": 15,
+    "address": {
+        "street": "Barbara Run",
+        "city": "Ericaton",
+        "state": "Alabama",
+        "zip": "66227"
+    },
+    "contact": {
+        "phone": "+1-662-713-8289x0669",
+        "servicePhone": "800481693"
+    },
+    "birthday": "2010-10-05",
+    "ip": "207.127.45.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose his those professional first. School anyone cut under. Knowledge many scene which they newspaper.",
+        "bio": "Improve project speech course. Set really remember section."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
