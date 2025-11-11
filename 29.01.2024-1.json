@@ -1,0 +1,25 @@
+{
+    "name": "Marissa Davis",
+    "age": 28,
+    "address": {
+        "street": "Burns Trafficway",
+        "city": "North Lindseybury",
+        "state": "Kentucky",
+        "zip": "24118"
+    },
+    "contact": {
+        "phone": "3462730746",
+        "servicePhone": "800038581"
+    },
+    "birthday": "1997-13-08",
+    "ip": "223.86.198.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Sister fish party interest building. Also effort couple seek ready. Young seat leg result.",
+        "bio": "Land ago which. Speech receive time range fall fish happy bill.\nFinish single him development season present. Film reveal experience nor it dog add."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
